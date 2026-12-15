@@ -1,8 +1,10 @@
+<p align="center"><img src="docs/images/banner.jpg" alt="Eye disease screening banner" width="100%"></p>
+
 # Eye disease screening
 
 A small Flask app that takes a retinal (fundus) photograph, uploaded or fetched from a link, and returns the probability of each of four classes: cataract, diabetic retinopathy, glaucoma, or a normal eye.
 
-![Sample retinal images from the four classes](docs/sample-classes.jpg)
+<p align="center"><img src="docs/images/how-it-works.png" alt="How Eye disease screening works" width="100%"></p>
 
 ## What is in this repository
 
@@ -21,6 +23,8 @@ A plain Keras CNN on 256 x 256 RGB images: three convolution and max-pooling blo
 The notebook also contains an earlier, deeper six-convolution variant with filter and feature-map visualisations.
 
 ## Results
+
+<p align="center"><img src="docs/images/results.png" alt="Eye disease screening results" width="100%"></p>
 
 Data: 4,217 labelled retinal images in four classes, split 80/20 into 3,374 training and 843 validation images.
 
